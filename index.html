@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kiarash Kashani compositing</title>
+<meta name="claude:search" content="Dark portfolio website for Kiarash Kashani, a junior VFX compositor. It has a showreel panel, followed by experience, tools and links.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,900&family=Manrope:wght@400;600;700&display=swap">
+<style>
+/* layout: oversized name, showreel, experience rows, tools, contact. Black with one blue-grey accent */
+:root{color-scheme:dark;--bg:#000;--panel:#0d1014;--line:#232a33;--fg:#e9edf2;--dim:#8e99a8;--teal:#8fa9c4;--orange:#8fa9c4}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:auto;padding-block:56px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Archivo,'Arial Black',sans-serif;font-stretch:125%;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,9.4vw,92px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em}
+h1 span{display:block;width:fit-content;background:linear-gradient(var(--teal),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--teal);margin:72px 0 18px}
+h3{font-size:20px;font-weight:700}
+p{max-width:60ch;margin:10px 0}
+.lead{font-size:clamp(18px,2.6vw,23px);line-height:1.5;margin-top:22px}
+.sub{color:var(--dim);font-weight:600;margin-top:6px}
+a{color:var(--teal);overflow-wrap:anywhere}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.reel{display:grid;place-items:center;aspect-ratio:16/9;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+a.reel{text-decoration:none;color:var(--fg);text-align:center;font-weight:700}
+a.reel:hover{border-color:var(--orange)}
+.reel b{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 14px;border-radius:50%;background:var(--orange);color:var(--bg);font-size:28px}
+.reel iframe{width:100%;height:100%;border:0}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 24px;padding:24px 0;border-top:1px solid var(--line)}
+.when{color:var(--orange);font-weight:700;font-size:14px}
+.job p{margin:6px 0 0;color:var(--dim)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.tools li{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:7px 18px;font-weight:600}
+@media(max-width:560px){.job{grid-template-columns:1fr}}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.contact a{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:7px 18px;font-weight:700;text-decoration:none}
+.contact a:hover{border-color:var(--teal)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Kiarash <span>Kashani</span></h1>
+<p class="lead">Compositor bringing CG and live action together in Nuke.</p>
+<p class="sub">Junior Compositor · Adelaide &amp; Sydney · Open to travel and new roles</p>
+<nav class="contact" aria-label="Contact and links"><a href="https://www.linkedin.com/in/kiarash-kashani" target="_blank" rel="noopener">LinkedIn</a><a href="https://vimeo.com/1110679462" target="_blank" rel="noopener">Showreel</a></nav>
+</header>
+
+<section aria-label="Showreel">
+<h2>Showreel</h2>
+<div class="reel"><iframe src="https://player.vimeo.com/video/1110679462" title="Compositing Showreel | Kiarash Kashani" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</section>
+
+<h2>Experience</h2>
+<div class="job"><div class="when">2026</div><div><h3>Animal Logic Academy, UTS</h3><p>Masters of Animation and Visualisation. Feature-quality compositing on full CG and VFX shows. Developed the Academy's compositing builder and diagnostic tools for lighting and compositing workflows.</p></div></div>
+<div class="job"><div class="when">4-month contract</div><div><h3>Alussein VFX</h3><p>Compositing on a feature film.</p></div></div>
+<div class="job"><div class="when">2024–2025</div><div><h3>Rising Sun Pictures</h3><p>VFX student focused on compositing, with FX and animation experience.</p></div></div>
+<div class="job"><div class="when">2023–2025</div><div><h3>University of South Australia</h3><p>Bachelor of Visual Effects.</p></div></div>
+
+<h2>Tools</h2>
+<ul class="tools"><li>Nuke</li><li>Boris FX Silhouette</li><li>ShotGrid</li><li>Maya</li><li>Unreal Engine</li><li>Adobe Suite</li></ul>
+
+</div>
+</body>
+</html>
